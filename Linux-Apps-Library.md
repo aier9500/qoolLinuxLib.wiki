@@ -1,7 +1,5 @@
 <sub>Go back to [Home](Home.md)</sub>
 
-# Linux Apps Library
-
 A list of very useful or very cool apps!
 
 Scroll down to [Index](#Index).
