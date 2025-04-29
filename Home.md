@@ -1,3 +1,3 @@
 # Homepage... work in progress!
 
-Go to [Linux Apps Library](linuxAppsLibrary.md).
+Go to [Linux Apps Library](Linux Apps Library — Home).
