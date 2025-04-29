@@ -1,4 +1,4 @@
-<sub>Go back to [🔗 Home](Home.md)</sub>
+<sub>Go back to [🔗 Home](https://github.com/aier9500/qoolLinuxLib/wiki)</sub>
 
 A list of very useful or very cool apps!
 
