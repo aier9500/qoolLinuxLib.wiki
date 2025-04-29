@@ -1,4 +1,4 @@
-<sub>Go back to [Linux Apps Library](../linuxAppsLibrary.md)</sub>
+<sub>Go back to [🔗 Linux Apps Library](https://github.com/aier9500/qoolLinuxLib/wiki)</sub>
 
 ## [Nautilus (File Manager)](https://apps.gnome.org/Nautilus/)
 

@@ -1,8 +1,8 @@
-<sub>Go back to [Home](Home.md)</sub>
+<sub>Go back to [🔗 Home](Home.md)</sub>
 
 A list of very useful or very cool apps!
 
-Scroll down to [Index](#Index).
+Scroll down to [🔗 Index](#Index).
 
 **<sub>Contacts</sub>**\
 Discord server: https://discord.gg/WkeNeu8NGt.
@@ -28,25 +28,25 @@ flatpak remote-add --if-not-exists --user flathub https://dl.flathub.org/repo/fl
 
 ## Index
 
-### [Editor’s Choice](Linux-Apps-Library/editorsChoice.md)
+### [🔗 Editor’s Choice](Linux-Apps-Library/editorsChoice.md)
 
 Try them out!
 
 These are apps that the editors have found a use for or have found very interesting.
 
-### [Essentials](Linux-Apps-Library/essentials.md)
+### [🔗 Essentials](Linux-Apps-Library/essentials.md)
 
 Highly recommended.
 
 These are apps that facilitate the use of your system and unlock its full potential.
 
-### [Popular](Linux-Apps-Library/popular.md)
+### [🔗 Popular](Linux-Apps-Library/popular.md)
 
 Download as needed.
 
 Your favorite apps from Windows/Mac, but on Linux!
 
-### [Gnomie](Linux-Apps-Library/gnomie.md)
+### [🔗 Gnomie](Linux-Apps-Library/gnomie.md)
 
 For the Gnome fans!
 
